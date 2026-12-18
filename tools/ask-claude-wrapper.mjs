@@ -26,7 +26,7 @@ const args = ['-p', '--output-format', 'json'];
 if (process.env.CLAUDE_WRITE === '1') {
   args.push('--permission-mode', 'acceptEdits', '--setting-sources', 'user');
 } else {
-  args.push('--safe-mode', '--disallowedTools', 'Bash', 'Edit', 'Write', 'NotebookEdit', 'WebFetch', 'WebSearch', '--strict-mcp-config');
+  args.push('--safe-mode', '--disallowedTools', 'Bash', 'Edit', 'Write', 'NotebookEdit', 'WebFetch', 'WebSearch');
 }
 
 const code = await runApp({
