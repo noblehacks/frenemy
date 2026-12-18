@@ -35,7 +35,7 @@ const kimiLine = text => JSON.stringify({ role: 'assistant', content: text }) + 
 const WRAPPERS = [
   { name: 'ask-claude', file: 'tools/ask-claude-wrapper.mjs', seat: 'CLAUDE', byArgument: false,
     good: { FAKE_STDOUT: JSON.stringify({ result: 'the answer' }) }, shown: 'the answer\n',
-    argv: () => ['-p', '--output-format', 'json', '--safe-mode', '--disallowedTools', 'Bash', 'Edit', 'Write', 'NotebookEdit', 'WebFetch', 'WebSearch', '--strict-mcp-config'] },
+    argv: () => ['-p', '--output-format', 'json', '--safe-mode', '--disallowedTools', 'Bash', 'Edit', 'Write', 'NotebookEdit', 'WebFetch', 'WebSearch'] },
   { name: 'ask-codex', file: 'tools/ask-codex-wrapper.mjs', seat: 'CODEX', byArgument: false,
     good: { FAKE_STDOUT: 'the answer\n' }, shown: 'the answer\n',
     argv: () => ['exec', '--sandbox', 'read-only', '--skip-git-repo-check', '-'] },

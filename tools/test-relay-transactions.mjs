@@ -100,7 +100,7 @@ const ROUTES = {
     answer: JSON.stringify({ result: 'fake claude answer' }),
     stdin: 'Use only your own tools for the assigned task. Do not delegate.\n' + PROMPT,
     argv: () => ['-p', '--output-format', 'json', '--safe-mode', '--disallowedTools', 'Bash', 'Edit', 'Write',
-      'NotebookEdit', 'WebFetch', 'WebSearch', '--strict-mcp-config'],
+      'NotebookEdit', 'WebFetch', 'WebSearch'],
   },
   codex: {
     answer: 'fake codex answer\n',
